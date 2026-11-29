@@ -1,0 +1,47 @@
+version: v0.4
+project:
+  name: BurnsideX
+  description: A Lean 4 proof of infinitude of free Burnside groups at odd exponents at least 491.
+  authors:
+    - Elias Judin (https://github.com/eliasjudin)
+    - Stefano Rocca (https://github.com/ster-oc)
+  responsible_maintainers:
+    - Elias Judin (https://github.com/eliasjudin)
+  license: Apache-2.0
+repository:
+  role: substantive-development
+sources:
+  - title: The Burnside problem for odd exponents
+    authors: [Agatha Atkarskaya, Eliyahu Rips, Katrin Tent]
+    id: https://arxiv.org/abs/2303.15997
+    type: article
+    location: Theorem 2.1 and Sections 4–8
+    relationship: formalizes
+    author_endorsement: other
+    note: The paper proves the cutoff 557. The present project refines its estimates to obtain 491.
+related_formalizations:
+  - id: https://github.com/ster-oc/BurnsideART
+    relationship: builds-on
+    note: Builds directly on unchanged modules from the Lean formalization by Elias Judin and Stefano Rocca at revision 4b46cc1e97dfad15f906c1c1044987bfd13419aa.
+status:
+  scope: Infinitude for all generator counts at least two and all odd exponents at least 491.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: BurnsideX.freeBurnside_infinite
+      file: BurnsideX/Infinitude.lean
+      statement: For m ≥ 2 and odd n ≥ 491, the quotient of the free group on Fin m by all nth powers is infinite.
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_declaration: BurnsideX.freeBurnside_infinite
+      comparator_config: comparator.json
+automation:
+  methods:
+    - method: agent
+      framework: OpenAI Codex
+      tool_setup: Lean development and proof verification with the pinned toolchain.
+acknowledgements: The source mathematics is due to Atkarskaya, Rips and Tent. BurnsideX is joint work by Elias Judin and Stefano Rocca, developed with OpenAI Codex.
+review:
+  status: self-assessed
+  reviewers: []

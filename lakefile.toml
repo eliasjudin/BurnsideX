@@ -1,0 +1,13 @@
+name = "burnside_x"
+version = "0.1.0"
+defaultTargets = ["BurnsideX"]
+
+[[require]]
+name = "art_formalization"
+git = "https://github.com/ster-oc/BurnsideART"
+rev = "4b46cc1e97dfad15f906c1c1044987bfd13419aa"
+
+[[lean_lib]]
+name = "BurnsideX"
+roots = ["BurnsideX", "BurnsideX.PeriodicGluing", "verification.Check", "verification.Challenge", "verification.PeriodicGluing"]
+globs = ["BurnsideX", "BurnsideX.PeriodicGluing", "verification.Check", "verification.Challenge", "verification.PeriodicGluing"]

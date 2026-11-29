@@ -1,0 +1,17 @@
+/.lake/
+/.cache/
+/.elan/
+/build/
+/dist/
+/tmp/
+*.olean
+*.olean.private
+*.ilean
+*.trace
+*.log
+*.export
+*.ndjson
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

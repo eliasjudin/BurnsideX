@@ -1,0 +1,18 @@
+{
+  "challenge_module": "verification.Challenge",
+  "solution_module": "BurnsideX.Infinitude",
+  "theorem_names": [
+    "BurnsideX.freeBurnside_infinite"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "nanoda_bin"
+    ]
+  }
+}
