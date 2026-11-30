@@ -1,0 +1,23 @@
+cff-version: "1.2.0"
+message: "If you use this formalization, please cite this exact revision."
+title: "BurnsideX: Infinitude for odd exponents at least 491 in Lean 4"
+type: software
+authors:
+  - family-names: Judin
+    given-names: Elias
+  - family-names: Rocca
+    given-names: Stefano
+repository-code: "https://github.com/eliasjudin/BurnsideX"
+url: "https://github.com/eliasjudin/BurnsideX/tree/884ca9e678cb52047b6af8927bfd90dd3872b9ef"
+commit: "884ca9e678cb52047b6af8927bfd90dd3872b9ef"
+license: Apache-2.0
+references:
+  - type: software
+    title: "BurnsideART: Infinitude for odd exponents at least 557 in Lean 4"
+    authors:
+      - family-names: Judin
+        given-names: Elias
+      - family-names: Rocca
+        given-names: Stefano
+    commit: "4b46cc1e97dfad15f906c1c1044987bfd13419aa"
+    url: "https://github.com/ster-oc/BurnsideART/tree/4b46cc1e97dfad15f906c1c1044987bfd13419aa"
