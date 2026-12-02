@@ -11,6 +11,14 @@ project:
 repository:
   role: substantive-development
 sources:
+  - title: "Free Burnside groups of odd exponent: from 557 to 491"
+    authors: [Elias Judin, Stefano Rocca]
+    id: https://arxiv.org/abs/2611.40101v1
+    type: article
+    location: Theorem
+    relationship: formalizes
+    author_endorsement: participated
+    note: Companion preprint; reference [5] cites the original proof revision 884ca9e678cb52047b6af8927bfd90dd3872b9ef.
   - title: The Burnside problem for odd exponents
     authors: [Agatha Atkarskaya, Eliyahu Rips, Katrin Tent]
     id: https://arxiv.org/abs/2303.15997
